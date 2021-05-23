@@ -13,3 +13,7 @@
 ## Casting `Any` to `Int`
 
 [[Source]](https://stackoverflow.com/questions/43876910/how-to-convert-any-to-int-in-kotlin)
+
+## Passing `interface` argument as a lambda function or otherwise
+
+[[Source]](https://stackoverflow.com/questions/41649535/pass-interface-as-parameter-in-kotlin)
