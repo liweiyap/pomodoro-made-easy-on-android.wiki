@@ -17,3 +17,16 @@
 ## Passing `interface` argument as a lambda function or otherwise
 
 [[Source]](https://stackoverflow.com/questions/41649535/pass-interface-as-parameter-in-kotlin)
+
+## The `it` keyword: the implicit name of a single parameter﻿ in a lambda function
+
+[[Source]](https://kotlinlang.org/docs/lambdas.html#it-implicit-name-of-a-single-parameter)
+[[Source]](https://discuss.kotlinlang.org/t/it-keyword/6869/2)
+
+Whenever you have a lambda function with exactly one parameter, you don’t have to declare the parameter explicitly; you can just use the name `it` and omit `->`. This is because the compiler can figure the signature out itself. The parameter will be implicitly declared under `it`. This makes a lot of the language constructs like `map`, `filter`, etc. easier to use as you do not have to specify the name of the parameter (you can if you want to).
+
+## Function literals
+
+[[Source]](https://kotlinlang.org/docs/lambdas.html#lambda-expressions-and-anonymous-functions)
+
+Lambda expressions and anonymous functions are _function literals_. _Function literals_ are functions that are not declared but passed immediately as an expression.
